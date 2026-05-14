@@ -1,0 +1,54 @@
+[
+  {
+    "matter_id": "M-2024-018",
+    "name": "Project Helios \u2014 TechCo Acquisition of VendorCorp",
+    "partner_name": "Sarah Chen",
+    "status": "active",
+    "opened_date": "2024-03-12",
+    "contract_ids": [
+      "ftenetworks-inc-02-18-2016-ex-99-4-strategic-alliance-agreement",
+      "integrityfunds-20200121-485bpos-ex-99-e-undr-contr-11948727-ex-99-e-undr-contr-s",
+      "sibannac-inc-12-04-2017-ex-2-1-strategic-alliance-agreement",
+      "intriconcorp-03-10-2009-ex-10-22-strategic-alliance-agreement",
+      "operaltd-04-30-2020-ex-4-14-service-agreement",
+      "limeenergyco-09-09-1999-ex-10-distributor-agreement",
+      "reynoldsconsumerproductsinc-20191115-s-1-ex-10-18-11896469-ex-10-18-supply-agree",
+      "healthcareintegratedtechnologiesinc-20190812-8-k-ex-10-1-11776966-ex-10-1-resell",
+      "loyaltypointinc-11-16-2004-ex-10-2-reseller-agreement",
+      "vericelcorp-08-06-2019-ex-10-10-supply-agreement"
+    ]
+  },
+  {
+    "matter_id": "M-2024-031",
+    "name": "Aurora Software License Renegotiation",
+    "partner_name": "David Okafor",
+    "status": "active",
+    "opened_date": "2024-07-01",
+    "contract_ids": [
+      "pfhospitalitygroupinc-20150923-10-12g-ex-10-1-9266710-ex-10-1-franchise-agreemen",
+      "chinarealestateinformationcorp-20090929-f-1-ex-10-32-4771615-ex-10-32-content-li",
+      "pfhospitalitygroupinc-20150923-10-12g-ex-10-1-9266710-ex-10-1-franchise-agreemen",
+      "corioinc-07-20-2000-ex-10-5-license-and-hosting-agreement",
+      "bncmortgageinc-05-17-1999-ex-10-4-licensing-and-web-site-hosting-agreement",
+      "nelnetinc-04-08-2020-ex-1-joint-filing-agreement",
+      "veoneer-inc-02-21-2020-ex-10-11-joint-venture-agreement",
+      "metlife-inc-remarketing-agreement"
+    ]
+  },
+  {
+    "matter_id": "M-2025-002",
+    "name": "Northwind Brand Portfolio Renegotiation",
+    "partner_name": "Priya Nair",
+    "status": "active",
+    "opened_date": "2025-01-15",
+    "contract_ids": [
+      "whitesmoke-inc-11-08-2011-ex-10-26-promotion-and-distribution-agreement",
+      "adamsgolfinc-03-21-2005-ex-10-17-endorsement-agreement",
+      "kiromicbiopharma-inc-05-11-2020-ex-10-23-consulting-agreement",
+      "dominiadvisortrust-02-18-2005-ex-99-h-2-sponsorship-agreement",
+      "bontonstoresinc-04-20-2018-ex-99-3-agency-agreement",
+      "cerenceinc-20191002-8-k-ex-10-4-11827494-ex-10-4-intellectual-property-agreement",
+      "premierbiomedicalinc-05-14-2020-ex-10-2-intellectual-property-agreement"
+    ]
+  }
+]

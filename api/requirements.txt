@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+anthropic
+chromadb
+voyageai
+rank-bm25
+datasets
+httpx
+python-dotenv
+pydantic

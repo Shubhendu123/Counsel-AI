@@ -1,0 +1,47 @@
+[
+  {
+    "id": "fp-001",
+    "title": "Standard Limitation-of-Liability Playbook",
+    "practice_area": "commercial_contracts",
+    "tags": ["limitation of liability", "damages cap", "mutual cap", "aggregate cap"],
+    "author": "Commercial Transactions Practice Group",
+    "date": "2023-11-15",
+    "content": "The firm's standard position on limitation-of-liability (LOL) clauses balances client exposure against counterparty risk tolerance. For technology and SaaS contracts, the firm recommends a mutual aggregate cap set at twelve months of fees paid or payable in the preceding twelve-month period. This cap should cover direct damages only; consequential, indirect, special, and punitive damages should be mutually excluded with narrow carve-outs. Mandatory carve-outs from the cap include: (1) indemnification obligations for third-party IP infringement claims, (2) breaches of confidentiality obligations, (3) gross negligence or willful misconduct, and (4) death or personal injury. Where a client faces asymmetric risk (e.g., a SaaS vendor holding sensitive regulated data), the firm negotiates for a higher cap—typically twenty-four months of fees or a fixed dollar threshold—on the vendor side, while preserving the lower cap for the client. The firm's fallback position accepts a one-time-fee-based cap only when the contract duration is under twelve months and total fees are below $250,000. Partners should document any deviation from these positions in the matter engagement memo."
+  },
+  {
+    "id": "fp-002",
+    "title": "Indemnification Clause Drafting Standards",
+    "practice_area": "commercial_contracts",
+    "tags": ["indemnification", "third-party claims", "IP infringement", "mutual indemnity"],
+    "author": "Commercial Transactions Practice Group",
+    "date": "2023-09-22",
+    "content": "The firm drafts indemnification clauses using a three-tier structure: (1) general mutual indemnity for bodily injury and property damage caused by the indemnifying party's negligence; (2) technology-specific indemnity by the vendor for third-party claims alleging that the vendor's software infringes a patent, copyright, or trade secret; and (3) data indemnity by whichever party is responsible for a data breach affecting the other's confidential information. The IP indemnity provision should include standard carve-outs excluding claims arising from: modifications made by the indemnitee, combination with third-party products not provided by the vendor, or indemnitee's continued use after receiving notice of infringement and a non-infringing alternative. Procedural obligations require prompt written notice, sole control of defense by the indemnifying party (subject to the indemnitee's right to participate at its own cost), and the indemnitee's obligation not to settle without written consent. For transactions over $5 million in annual contract value, the firm recommends requiring the vendor to maintain commercial general liability insurance of at least $5 million per occurrence as a condition to the indemnity obligation."
+  },
+  {
+    "id": "fp-003",
+    "title": "Most-Favored-Nation Pricing Clause Guidance",
+    "practice_area": "commercial_contracts",
+    "tags": ["most-favored-nation", "MFN", "pricing", "price parity"],
+    "author": "Commercial Transactions Practice Group",
+    "date": "2023-06-10",
+    "content": "Most-favored-nation (MFN) pricing clauses require a vendor to offer a client pricing no less favorable than the best pricing offered to any other similarly situated customer. The firm's guidance for negotiating MFN provisions addresses four key issues. First, comparability: MFN clauses should define the comparison class precisely—'similarly situated customers' should be defined by minimum contract value, contract duration, and volume commitments, to prevent the vendor from gaming the clause through bespoke deal structures. Second, scope: the MFN obligation should cover the full economic package (list price, discount tiers, bundled services, and payment terms) rather than list price alone. Third, audit right: the firm recommends including a right for the client to audit vendor pricing records no more than once per year on reasonable notice, with results subject to confidentiality. Fourth, remedy: upon discovery of a pricing breach, the client should receive a retroactive credit or rebate equal to the difference, applied to the next invoice. MFN clauses in regulated industries (healthcare, financial services) require additional counsel review to ensure compliance with anti-kickback and price-fixing regulations. The firm generally advises against perpetual MFN clauses; a two-to-three-year sunset with renewal option is preferred."
+  },
+  {
+    "id": "fp-004",
+    "title": "Governing Law and Dispute Resolution Playbook",
+    "practice_area": "dispute_resolution",
+    "tags": ["governing law", "dispute resolution", "arbitration", "jurisdiction", "Delaware"],
+    "author": "Litigation and Arbitration Practice Group",
+    "date": "2024-01-08",
+    "content": "The firm's preferred governing law for commercial contracts is Delaware, given its well-developed body of commercial case law and predictable judicial outcomes. Where a counterparty insists on its home state, New York is an acceptable alternative for financial services transactions; California is acceptable only where the client is headquartered there and total contract value exceeds $10 million. The firm recommends mandatory pre-litigation negotiation: senior executive escalation for thirty days before any formal proceeding. For disputes above $250,000 in controversy, the firm recommends binding arbitration under AAA Commercial Arbitration Rules with a single arbitrator for disputes up to $1 million and a three-arbitrator panel for larger disputes. Arbitration should be seated in New York or Chicago. For cross-border transactions, the firm uses ICC arbitration with English as the language of proceedings. Small claims (under $250,000) may be resolved in courts of competent jurisdiction in the agreed venue. Class action waivers should be included where permissible under applicable law. Confidentiality of arbitral proceedings and awards should be specified. Emergency interim relief from courts of competent jurisdiction should be expressly preserved notwithstanding the arbitration obligation."
+  },
+  {
+    "id": "fp-005",
+    "title": "Data Processing and GDPR Addendum Template Guidance",
+    "practice_area": "privacy_technology",
+    "tags": ["GDPR", "data processing", "DPA", "data subject rights", "SCCs", "privacy"],
+    "author": "Privacy and Technology Practice Group",
+    "date": "2024-03-01",
+    "content": "When a vendor processes personal data on behalf of a client that is subject to GDPR or equivalent privacy law, the engagement must include a Data Processing Agreement (DPA) meeting the requirements of GDPR Article 28. The firm's standard DPA template covers: (1) subject matter, nature, purpose, and duration of processing; (2) categories of personal data and data subjects; (3) processor obligations, including processing only on documented instructions, confidentiality obligations binding all authorized personnel, technical and organizational security measures meeting ISO 27001 or SOC 2 Type II standards, sub-processor management with prior written consent and flow-down obligations, and cooperation with the controller's audits; (4) data subject rights fulfillment within regulatory timeframes (erasure requests within 30 days, access requests within 30 days); and (5) breach notification to the controller within 72 hours of discovery. For transfers of personal data from the EEA to third countries without an adequacy decision, the template includes the EU Standard Contractual Clauses (Controller-to-Processor, Annex II). The firm requires vendors to maintain a record of processing activities and provide it on request. DPAs should be executed at or before contract execution and treated as an exhibit to the main agreement. Any deviation from the template DPA requires review by the firm's privacy practice group."
+  }
+]

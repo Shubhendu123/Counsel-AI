@@ -1,0 +1,132 @@
+[
+  {
+    "id": "q01",
+    "category": "single_contract",
+    "question": "What indemnification obligations does the IntriCon strategic alliance agreement impose on each party, and are there carve-outs for IP infringement?",
+    "matter_id": "M-2024-018",
+    "expected_doc_ids": ["intriconcorp-03-10-2009-ex-10-22-strategic-alliance-agreement"],
+    "expected_keywords": ["indemnif", "liability", "intellectual property", "infringement"],
+    "warranted_tools": ["search_dms"]
+  },
+  {
+    "id": "q02",
+    "category": "single_contract",
+    "question": "What termination rights and notice periods does the Oper Ltd service agreement grant each party?",
+    "matter_id": "M-2024-018",
+    "expected_doc_ids": ["operaltd-04-30-2020-ex-4-14-service-agreement"],
+    "expected_keywords": ["terminat", "notice", "breach", "convenience"],
+    "warranted_tools": ["search_dms"]
+  },
+  {
+    "id": "q03",
+    "category": "cross_contract_comparison",
+    "question": "Compare the limitation of liability clauses across the M-2024-018 vendor contracts. Which contract has the most restrictive aggregate cap?",
+    "matter_id": "M-2024-018",
+    "expected_doc_ids": [
+      "intriconcorp-03-10-2009-ex-10-22-strategic-alliance-agreement",
+      "loyaltypointinc-11-16-2004-ex-10-2-reseller-agreement",
+      "operaltd-04-30-2020-ex-4-14-service-agreement"
+    ],
+    "expected_keywords": ["limitation", "liability", "aggregate", "cap", "exceed"],
+    "warranted_tools": ["search_dms", "get_matter"]
+  },
+  {
+    "id": "q04",
+    "category": "cross_contract_comparison",
+    "question": "Which M-2024-018 contracts require binding arbitration for disputes, and what arbitral rules or forums do they specify?",
+    "matter_id": "M-2024-018",
+    "expected_doc_ids": [
+      "intriconcorp-03-10-2009-ex-10-22-strategic-alliance-agreement",
+      "loyaltypointinc-11-16-2004-ex-10-2-reseller-agreement",
+      "operaltd-04-30-2020-ex-4-14-service-agreement"
+    ],
+    "expected_keywords": ["arbitrat", "dispute", "forum", "AAA", "JAMS"],
+    "warranted_tools": ["search_dms"]
+  },
+  {
+    "id": "q05",
+    "category": "cross_contract_comparison",
+    "question": "Across the Aurora software license matter (M-2024-031), what IP ownership and license-back provisions appear in the contracts, and do any assign work-for-hire rights?",
+    "matter_id": "M-2024-031",
+    "expected_doc_ids": [
+      "chinarealestateinformationcorp-20090929-f-1-ex-10-32-4771615-ex-10-32-content-li",
+      "corioinc-07-20-2000-ex-10-5-license-and-hosting-agreement",
+      "bncmortgageinc-05-17-1999-ex-10-4-licensing-and-web-site-hosting-agreement"
+    ],
+    "expected_keywords": ["intellectual property", "license", "ownership", "assign", "work for hire"],
+    "warranted_tools": ["search_dms", "get_matter"]
+  },
+  {
+    "id": "q06",
+    "category": "caselaw_lookup",
+    "question": "What is the core economic loss rule holding in Dream Finders Homes LLC v. Weyerhaeuser, and under what narrow circumstances did the court allow tort claims to proceed alongside breach of contract?",
+    "matter_id": null,
+    "expected_doc_ids": ["10019904-dream-finders-homes-llc-a-florida-limited-liabili"],
+    "expected_keywords": ["economic loss", "tort", "contract", "negligence", "warranty"],
+    "warranted_tools": ["search_caselaw"]
+  },
+  {
+    "id": "q07",
+    "category": "caselaw_lookup",
+    "question": "How did Clifton Steel Co. v. Trinity Equipment analyze contract ambiguity and the contra proferentem doctrine for a noncompete clause?",
+    "matter_id": null,
+    "expected_doc_ids": ["4505758-clifton-steel-co-v-trinity-equip-co"],
+    "expected_keywords": ["ambiguity", "contra proferentem", "noncompete", "interpret"],
+    "warranted_tools": ["search_caselaw"]
+  },
+  {
+    "id": "q08",
+    "category": "multi_source_synthesis",
+    "question": "In Matter M-2024-018, what limitation-of-liability caps appear in the vendor contracts, and does case law support enforcing such caps against economic loss claims?",
+    "matter_id": "M-2024-018",
+    "expected_doc_ids": [
+      "intriconcorp-03-10-2009-ex-10-22-strategic-alliance-agreement",
+      "10019904-dream-finders-homes-llc-a-florida-limited-liabili"
+    ],
+    "expected_keywords": ["limitation", "liability", "economic loss", "enforce", "cap"],
+    "warranted_tools": ["search_dms", "search_caselaw", "get_matter"]
+  },
+  {
+    "id": "q09",
+    "category": "multi_source_synthesis",
+    "question": "Compare indemnification scope across M-2024-018 contracts and flag any provisions that go beyond standard mutual IP infringement indemnification.",
+    "matter_id": "M-2024-018",
+    "expected_doc_ids": [
+      "intriconcorp-03-10-2009-ex-10-22-strategic-alliance-agreement",
+      "loyaltypointinc-11-16-2004-ex-10-2-reseller-agreement",
+      "healthcareintegratedtechnologiesinc-20190812-8-k-ex-10-1-11776966-ex-10-1-resell"
+    ],
+    "expected_keywords": ["indemnif", "mutual", "infringement", "IP", "third party"],
+    "warranted_tools": ["search_dms", "get_matter"]
+  },
+  {
+    "id": "q10",
+    "category": "multi_source_synthesis",
+    "question": "What does the Clifton Steel noncompete analysis teach about interpreting exclusivity scope, and how do the exclusivity clauses in M-2024-018 contracts hold up under that framework?",
+    "matter_id": "M-2024-018",
+    "expected_doc_ids": [
+      "4505758-clifton-steel-co-v-trinity-equip-co",
+      "intriconcorp-03-10-2009-ex-10-22-strategic-alliance-agreement"
+    ],
+    "expected_keywords": ["exclusiv", "noncompete", "scope", "ambiguity", "customer"],
+    "warranted_tools": ["search_dms", "search_caselaw"]
+  },
+  {
+    "id": "q11",
+    "category": "edge_case",
+    "question": "What GDPR data processing obligations and data subject rights provisions appear in the M-2025-002 contracts?",
+    "matter_id": "M-2025-002",
+    "expected_doc_ids": [],
+    "expected_keywords": ["GDPR", "data processing", "personal data", "data subject"],
+    "warranted_tools": ["search_dms"]
+  },
+  {
+    "id": "q12",
+    "category": "edge_case",
+    "question": "Is there a most-favored-nation pricing clause in any contract across all matters, and if so, what conditions trigger it?",
+    "matter_id": null,
+    "expected_doc_ids": [],
+    "expected_keywords": ["most favored nation", "MFN", "pricing", "price"],
+    "warranted_tools": ["search_dms"]
+  }
+]

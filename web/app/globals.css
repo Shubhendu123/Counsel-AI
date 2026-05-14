@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  /* Colors */
+  --color-canvas: #FAFAF7;
+  --color-elevated: #FFFFFF;
+  --color-ink-primary: #0A0E1A;
+  --color-ink-secondary: #4A4F5C;
+  --color-ink-muted: #7A7F8C;
+  --color-accent-navy: #0B2545;
+  --color-accent-navy-hover: #1A3A5C;
+  --color-accent-oxblood: #7A1F2B;
+  --color-accent-parchment: #F4EFE0;
+  --color-line-hairline: #E5E5E0;
+  --color-line-strong: #B0B0A8;
+
+  /* Typography */
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+
+  /* Border radius — restrained, editorial */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 4px;
+  --radius-xl: 4px;
+  --radius-2xl: 4px;
+  --radius-3xl: 4px;
+  --radius-4xl: 4px;
+
+  /* Max width */
+  --container-7xl: 1280px;
+
+  /* shadcn CSS variable overrides */
+  --color-background: var(--color-canvas);
+  --color-foreground: var(--color-ink-primary);
+  --color-card: var(--color-elevated);
+  --color-card-foreground: var(--color-ink-primary);
+  --color-popover: var(--color-elevated);
+  --color-popover-foreground: var(--color-ink-primary);
+  --color-primary: var(--color-accent-navy);
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary: var(--color-accent-parchment);
+  --color-secondary-foreground: var(--color-ink-primary);
+  --color-muted: #F0EFE9;
+  --color-muted-foreground: var(--color-ink-muted);
+  --color-accent: var(--color-accent-parchment);
+  --color-accent-foreground: var(--color-ink-primary);
+  --color-destructive: var(--color-accent-oxblood);
+  --color-border: var(--color-line-hairline);
+  --color-input: var(--color-line-hairline);
+  --color-ring: var(--color-accent-navy);
+  --radius: 2px;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-canvas text-ink-primary font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .font-serif-display {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
